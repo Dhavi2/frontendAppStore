@@ -1,0 +1,71 @@
+/* Page background */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f8;
+}
+
+/* Form container */
+form {
+  width: 420px;
+  margin: 40px auto;
+  padding: 25px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Inputs & textarea */
+input,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-top: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+/* Focus state */
+input:focus,
+textarea:focus {
+  border-color: #007bff;
+}
+
+/* Textarea height */
+textarea {
+  resize: none;
+  height: 90px;
+}
+
+/* Error message */
+.error {
+  color: #d93025;
+  font-size: 12px;
+  margin: 4px 0 6px;
+}
+
+/* Submit button */
+button {
+  width: 30%;
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #007bff;
+  color: #ffffff;
+  font-size: 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+/* Button hover */
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Button active */
+button:active {
+  transform: scale(0.98);
+}
